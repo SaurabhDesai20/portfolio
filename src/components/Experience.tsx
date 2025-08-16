@@ -111,27 +111,6 @@ const Experience = () => {
             ))}
           </div>
         </div>
-
-        {/* Summary Stats */}
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
-          {[
-            { number: '2+', label: 'Internships Completed', icon: '💼' },
-            { number: '5+', label: 'Projects Delivered', icon: '🚀' },
-            { number: '100%', label: 'Client Satisfaction', icon: '⭐' }
-          ].map((stat, index) => (
-            <div 
-              key={index}
-              className="text-center skill-card group"
-              style={{ animationDelay: `${index * 0.1}s` }}
-            >
-              <div className="text-4xl mb-4 group-hover:scale-110 transition-transform duration-300">
-                {stat.icon}
-              </div>
-              <div className="text-3xl font-bold hero-text mb-2">{stat.number}</div>
-              <div className="text-muted-foreground">{stat.label}</div>
-            </div>
-          ))}
-        </div>
       </div>
     </section>
   );

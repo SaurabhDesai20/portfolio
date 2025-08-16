@@ -6,28 +6,28 @@ const Education = () => {
       degree: 'Bachelor of Engineering in Information Technology',
       institution: 'Vasantdada Patil Prathisthan College of Engineering',
       period: 'Aug 2021 – July 2025',
-      score: 'CGPA: 6.94',
+      // score: 'CGPA: 6.94',
       icon: '🎓',
       color: 'from-blue-500 to-purple-500',
-      status: 'Current'
+      // status: 'Current'
     },
     {
       degree: 'Higher Secondary Certificate (HSC)',
       institution: 'Om Satyasai Jr. College, Bhandara',
-      period: 'Aug 2021 – July 2025',
-      score: '81.17%',
+      period: 'Aug 2019 – July 2021',
+      // score: '81.17%',
       icon: '📚',
       color: 'from-green-500 to-teal-500',
-      status: 'Completed'
+      // status: 'Completed'
     },
     {
       degree: 'Secondary School Certificate (SSC)',
       institution: "St. Stanislaus High School, Bandra",
       period: 'June 2010 – July 2019',
-      score: '68.60%',
+      // score: '68.60%',
       icon: '🏫',
       color: 'from-orange-500 to-red-500',
-      status: 'Completed'
+      // status: 'Completed'
     }
   ];
 
@@ -60,19 +60,6 @@ const Education = () => {
                 <div className="flex-1">
                   <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-3">
                     <h3 className="text-xl font-bold mb-2 sm:mb-0">{education.degree}</h3>
-                    <div className="flex items-center gap-4">
-                      <span className={`px-3 py-1 rounded-full text-xs font-medium ${
-                        education.status === 'Current' 
-                          ? 'bg-primary/20 text-primary' 
-                          : 'bg-green-500/20 text-green-400'
-                      }`}>
-                        {education.status}
-                      </span>
-                      <div className="flex items-center text-primary font-semibold">
-                        <Award className="w-4 h-4 mr-1" />
-                        {education.score}
-                      </div>
-                    </div>
                   </div>
                   
                   <h4 className="text-lg text-muted-foreground mb-2">{education.institution}</h4>

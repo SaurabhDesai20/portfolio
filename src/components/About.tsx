@@ -52,11 +52,6 @@ const About = () => {
             
             <h3 className="text-2xl font-bold mb-4">Saurabh Santosh Desai</h3>
             <p className="text-primary font-semibold mb-4">IT Student & Software Developer</p>
-            <p className="text-muted-foreground leading-relaxed">
-              Currently pursuing Bachelor of Engineering in Information Technology with a passion for 
-              full-stack development. Experienced in building web applications using modern technologies 
-              and frameworks.
-            </p>
           </div>
 
           {/* Right side - Skills and description */}

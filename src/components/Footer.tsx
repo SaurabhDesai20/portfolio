@@ -91,7 +91,7 @@ const Footer = () => {
         <div className="mt-8 pt-8 border-t border-border">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-muted-foreground text-sm flex items-center">
-              © {currentYear} Saurabh Santosh Desai. Made with <Heart className="w-4 h-4 mx-1 text-red-500" /> and lots of ☕
+              © {currentYear} Saurabh Santosh Desai.
             </p>
             <p className="text-muted-foreground text-sm mt-2 md:mt-0">
               Built with React.js & Tailwind CSS
